@@ -1,9 +1,9 @@
 [project]
-name = "freshservice-mcp"
+name = "iflow-mcp_effytech-freshservice_mcp"
 version = "1.0.0"
 description = "An MCP server for Freshservice"
 readme = "README.md"
-requires-python = ">=3.13"
+requires-python = ">=3.11"
 dependencies = [
     "build>=1.2.2.post1",
     "httpx==0.28.1",
@@ -24,5 +24,4 @@ name = "Vijay Ragunath"
 email = "vijay.r@effy.co.in"
 
 [project.scripts]
-freshservice-mcp = "freshservice_mcp.server:main"
-
+iflow-mcp_effytech-freshservice_mcp = "freshservice_mcp.server:main"
